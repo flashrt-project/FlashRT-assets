@@ -18,7 +18,7 @@ in a README, and each is labelled with its factor below.
 
 | film | what it shows | gif speed |
 |---|---|---|
-| `thor_pi05` | π0.5 on Jetson AGX Thor, four arms; updated native inference at 22.2 ms / 45.1 Hz | 2× |
+| `thor_pi05` | π0.5 on Jetson AGX Thor, four arms; updated native inference at 22.2 ms / 45.1 Hz median | 2× |
 | `pi05_race` | π0.5 on RTX 5090, four ways of executing one checkpoint | 1.5× |
 | `groot_race` | GR00T N1.7 on RTX 5090, two camera views | 3× |
 | `thor_groot` | GR00T N1.7 on Jetson AGX Thor | 5× |
