@@ -10,14 +10,15 @@ demo/gif/      the films, sped up and colour-reduced for inline display
 demo/mp4/      the same films at their recorded rate — one second per second
 ```
 
-Every film is one checkpoint executed several ways, recorded side by side on
-one wall clock, each pane advancing at the rate it was actually measured at.
+The films show model implementations recorded side by side on one wall clock,
+each pane advancing at its measured policy rate. Cross-host films identify
+the checkpoint used by each host.
 The `mp4/` copies play in real time; the `gif/` copies are sped up so they fit
 in a README, and each is labelled with its factor below.
 
 | film | what it shows | gif speed |
 |---|---|---|
-| `thor_pi05` | π0.5 on Jetson AGX Thor, four arms | 2× |
+| `thor_pi05` | π0.5 on Jetson AGX Thor, four arms; updated native inference at 22.2 ms / 45.1 Hz | 2× |
 | `pi05_race` | π0.5 on RTX 5090, four ways of executing one checkpoint | 1.5× |
 | `groot_race` | GR00T N1.7 on RTX 5090, two camera views | 3× |
 | `thor_groot` | GR00T N1.7 on Jetson AGX Thor | 5× |
