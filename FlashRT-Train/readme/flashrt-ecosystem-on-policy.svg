@@ -1,8 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="574" viewBox="0 0 1320 574" role="img" aria-labelledby="title desc"><title id="title">FlashRT training and inference architecture</title><desc id="desc">Shared isomorphic kernels serve training replay and inference rollout. Matching example bit patterns show bit-exact replay. A checkmark connects the result to the on-policy PPO ratio of one before the first update.</desc><defs><linearGradient id="card" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#f1f6f9"/></linearGradient><linearGradient id="hub" x2="1" y2="1"><stop stop-color="#131f30"/><stop offset="1" stop-color="#273d51"/></linearGradient><marker id="arrow" markerUnits="userSpaceOnUse" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M2 1.5 8 5 2 8.5" fill="none" stroke="#8296a4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker><clipPath id="robot"><circle cx="536" cy="100" r="17"/></clipPath><linearGradient id="proofWire" gradientUnits="userSpaceOnUse" x1="875" x2="1027" y1="286" y2="340"><stop offset="0" stop-color="#ffab69"/><stop offset=".5" stop-color="#ffab69"/><stop offset="1" stop-color="#198166"/></linearGradient></defs><rect width="1320" height="574" fill="#fff"/><g font-family="Segoe UI,Arial,sans-serif">
-<path d="M660 147V176" fill="none" stroke="#8999a4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="574" viewBox="0 0 1320 574" role="img" aria-labelledby="title desc"><title id="title">FlashRT training and inference architecture</title><desc id="desc">Model families include π0.5 and Qwen. Shared isomorphic kernels serve training replay and inference rollout. Matching example bit patterns show bit-exact replay. A checkmark connects the result to the on-policy PPO ratio of one before the first update.</desc><defs><linearGradient id="card" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#f1f6f9"/></linearGradient><linearGradient id="hub" x2="1" y2="1"><stop stop-color="#131f30"/><stop offset="1" stop-color="#273d51"/></linearGradient><marker id="arrow" markerUnits="userSpaceOnUse" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M2 1.5 8 5 2 8.5" fill="none" stroke="#8296a4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker><clipPath id="robot"><circle cx="536" cy="100" r="17"/></clipPath><linearGradient id="proofWire" gradientUnits="userSpaceOnUse" x1="875" x2="1027" y1="286" y2="340"><stop offset="0" stop-color="#ffab69"/><stop offset=".5" stop-color="#ffab69"/><stop offset="1" stop-color="#198166"/></linearGradient></defs><rect width="1320" height="574" fill="#fff"/><g font-family="Segoe UI,Arial,sans-serif">
+<path d="M660 160V176" fill="none" stroke="#8999a4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
 <path d="M295 284H356" fill="none" stroke="#8999a4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
 <path d="M963 223H1024" fill="none" stroke="#8999a4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
 <path d="M660 397V426" fill="none" stroke="#8999a4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M504 145V152Q504 160 512 160H1070Q1078 160 1078 152V145" fill="none" stroke="#8999a4" stroke-width="2" stroke-linecap="round"/>
+<g transform="translate(-156 0)">
 <rect x="251" y="22" width="818" height="123" rx="19" fill="url(#card)" stroke="#c9d8e5" stroke-width="1.4"/><text x="660.0" y="51" fill="#436176" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="2.2">ALGORITHM HOSTS</text>
 <rect x="274" y="73" width="180" height="54" rx="9" fill="#ffffff" stroke="#dce5ed" stroke-width="1.4"/>
 <rect x="467" y="73" width="178" height="54" rx="9" fill="#ffffff" stroke="#dce5ed" stroke-width="1.4"/>
@@ -15,6 +17,15 @@
 <text x="714" y="108" fill="#222a30" font-size="25" font-weight="700" text-anchor="start" >GR00T</text>
 <text x="865" y="108" fill="#617599" font-size="23" font-weight="700" text-anchor="start" font-family="Consolas,monospace">‹/›</text>
 <text x="911" y="108" fill="#182838" font-size="21" font-weight="600" text-anchor="start" >Custom host</text>
+</g>
+<g id="model-families">
+<rect x="931" y="22" width="294" height="123" rx="19" fill="url(#card)" stroke="#c9d8e5" stroke-width="1.4"/>
+<text x="1078" y="51" fill="#436176" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="2.2">MODEL FAMILIES</text>
+<rect x="949" y="73" width="116" height="54" rx="9" fill="#ffffff" stroke="#dce5ed" stroke-width="1.4"/>
+<text x="1007" y="108" fill="#263744" font-size="25" font-weight="650" text-anchor="middle">π0.5</text>
+<rect x="1077" y="73" width="130" height="54" rx="9" fill="#ffffff" stroke="#dce5ed" stroke-width="1.4"/>
+<text x="1142" y="108" fill="#6756c5" font-size="25" font-weight="700" text-anchor="middle">Qwen</text>
+</g>
 <rect x="24" y="211" width="269" height="146" rx="19" fill="url(#card)" stroke="#c9d8e5" stroke-width="1.4"/><text x="158.5" y="240" fill="#436176" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="2.2">FRAMEWORKS</text>
 <rect x="41" y="263" width="132" height="66" rx="9" fill="#ffffff" stroke="#dce5ed" stroke-width="1.4"/>
 <rect x="183" y="263" width="93" height="66" rx="9" fill="#ffffff" stroke="#dce5ed" stroke-width="1.4"/>
